@@ -19,7 +19,7 @@ O nome vem do tatu, um bicho brasileiro que se protege com o próprio casco. É 
 
 ## O que fazemos
 
-| | |
+| Serviço | O que entregamos |
 |---|---|
 | **Sites e landing pages** | Páginas rápidas, acessíveis e animadas. |
 | **Sistemas web sob medida** | ERP, CRM, painéis e SaaS construídos em volta das regras da sua empresa. |
